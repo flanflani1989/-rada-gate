@@ -1,0 +1,6 @@
+{
+  "name": "بوابة الردع الإلكتروني - منظومة فحص بطاقات NFC",
+  "description": "منظومة البوابة الإلكترونية الأمنية لجهاز الردع لمكافحة الإرهاب والجريمة المنظمة - فحص بطاقات NFC المشفرة، إدارة بيانات العناصر، سجل الدخول والمزامنة مع إكسل وقوقل شيت.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
